@@ -1,1 +1,1 @@
-A simple web site with _xHTML_ and _CSS_. 
+A simple website coded using _xHTML_ and _CSS_. 
